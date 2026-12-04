@@ -129,7 +129,7 @@
     "institution": "Instituto Nazionale di Oceanografia e di Geofisica Sperimentale (OGS)",
     "country": "Italy",
     "email": "apirro@ogs.it",
-    "imageUrl": "Pirro.jpeg",
+    "imageUrl": "/images/steering-team/Pirro.jpeg",
     "imagePosition": "center 25%",
     "bio": "Nunzia Pirro is a physical oceanographer and researcher at the National Institute of Oceanography and Applied Geophysics (OGS), Italy. Her research focuses on ocean dynamics and circulation across multiple spatial and temporal scales, combining in-situ observations, laboratory experiments, theoretical approaches, and numerical modelling. She has extensive experience with autonomous observing platforms, including underwater gliders and Argo floats, from mission planning and operations to data analysis and scientific interpretation. She currently leads the AURORA project, investigating abyssal upwelling and the role of small-scale turbulence and mixing in deep ocean circulation through an integrated, multi-platform observational approach."
   },
@@ -158,7 +158,7 @@
     "institution": "Fisheries and Oceans Canada",
     "country": "Canada",
     "email": "clark.richards@dfo-mpo.gc.ca",
-    "imageUrl": "ClarkRichards.jpeg",
+    "imageUrl": "/images/steering-team/ClarkRichards.jpeg",
     "imagePosition": "center 25%",
     "bio": "Dr. Clark Richards, Research Scientist at the Bedford Institute of Oceanography in Halifax, Nova Scotia, is a physical oceanographer studying how ocean water is mixed and transformed. His primary program revolves around regular monitoring of ocean/ice properties and flow through the Canadian Arctic Archipelago. He is the PI of the DFO coastal glider group, using autonomous ocean gliders to sample the continental shelf and slope of Atlantic Canada and also a member of the Argo Canada research team, where he has worked on characterizing new sensors and developing software tools to facilitate access to the data."
   },
@@ -178,7 +178,7 @@
     "institution": "Centro de Investigación Cientifia y de Educación de Ensenada (CICESE)",
     "country": "Mexico",
     "email": "tenreiro@cicese.edu.mx",
-    "imageUrl": "TENREIRO_NOV2026.jpeg",
+    "imageUrl": "/images/steering-team/TENREIRO_NOV2026.jpeg",
     "imagePosition": "center 25%",
     "bio": "Dr. Tenreiro’s research emphasizes the acquisition and analysis of oceanographic observations using moored instrumentation, metocean buoys, and autonomous platforms. His work addresses ocean circulation dynamics, with particular focus on mesoscale eddies and their depth-dependent impacts on transport and mixing. By conducting multiscale operational studies supported by advanced observing technologies, he has contributed to the observational basis required to quantify regional water-mass pathways and associated physical processes. As a member of the Mexican CANEK and GMOG groups and through international collaborations, he conducts in situ measurements of currents and water-mass properties across diverse ocean basins, thereby supporting the assessment of, and response to, impacts associated with extreme events."
   },
@@ -197,7 +197,7 @@
     "role": "OceanGliders Steering Team member",
     "institution": "SOCIB",
     "country": "Spain",
-    "email": "nzarokanellos@socib.es",
+    "email": "/images/steering-team/nzarokanellos@socib.es",
     "imageUrl": "nikos.jpeg",
     "imagePosition": "center 25%",
     "bio": "Nikolaos D. Zarokanellos is an expert in ocean glider research and autonomous underwater technologies. He focuses on developing advanced multi-platform systems for real-time ocean and coastal observing. Throughout his career, Zarokanellos has served as principal investigator and key collaborator on numerous European and international research projects. His primary expertise integrates in situ observations, remote sensing data, and numerical simulation outputs to investigate how mesoscale and submesoscale dynamics influence upper-ocean circulation. By mapping vertical exchange, lateral advection, mixing processes, and the resulting biogeochemical changes, his multidisciplinary approach advances understanding of marine environments and their significance within the global climate system. As a contributor to the BOON mission within OceanGliders, Zarokanellos applies his expertise in collaborative science to help develop global ocean observation networks and advance autonomous oceanography."
